@@ -1,0 +1,11 @@
+# ComfyUI-MotionReFit-Deps — carries the MotionReFit pack's pip deps for Manager.
+# Keep this in EXACT sync with ../ComfyUI-MotionReFit/requirements.txt.
+# Do NOT list torch/torchvision (image-pinned).
+numpy
+scipy
+einops
+smplx==0.1.28
+ftfy
+regex
+tqdm
+clip @ git+https://github.com/openai/CLIP.git
